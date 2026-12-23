@@ -15,7 +15,14 @@ Complete [ITBA1000](https://github.com/NAIT-ITBA1000) before taking ITBA1500. Th
 ```mermaid
 flowchart TD
     ITBA1000["ITBA1000"] --> course["ITBA1500<br/>Professionalism for IT Business Analysis II"]
+    course --> ITBA2105["ITBA2105"]
+    course --> ITBA3060["ITBA3060"]
 ```
+
+## Courses that require ITBA1500
+
+- [ITBA2105 · Continuous Improvement Methodologies](https://github.com/NAIT-ITBA2105)
+- [ITBA3060 · IT Business Analysis Capstone](https://github.com/NAIT-ITBA3060)
 
 ## ITBA links
 
